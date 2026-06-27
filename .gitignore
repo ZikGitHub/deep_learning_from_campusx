@@ -1,0 +1,84 @@
+# Project-specific large/generated folders
+PetImages/
+PetImages/Cat/
+PetImages/Dog/
+articrafts/
+
+# Sensitive configuration and secrets
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.pub
+*.token
+*.secret
+*.secrets
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.password
+*.passwd
+*.credentials
+credentials.json
+config.local.*
+*.local
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter / notebook artifacts
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Model / data artifacts
+*.h5
+*.hdf5
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.pickle
+*.joblib
+*.log
+*.sqlite3
+*.db
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local project artifacts / notes
+cat.jpg
+dog.jpg
+*.pdf
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
